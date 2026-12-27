@@ -33,7 +33,7 @@ A single-page web app with nine games, filterable by course unit (I to V):
 
 - **One question bank, one schema.** All content lives in a structured bank (JSON) with five collections: questions, validity items, cases, glossary and sequences. Each item carries its unit, topic, difficulty, source lecture, correct answer, **legal basis**, explanation, and two review fields: `verificado` (date it was checked against the statute) and `revision_docente` (teacher approval status).
 - **A review loop outside the code.** The same bank is exported to a spreadsheet where each row is marked *approved / correct / discard*. The site is then regenerated with approved items only. The lawyer decides what reaches students; the code just carries the decision.
-- **Static and private by design.** The whole site is one HTML file (about 200 KB with the bank embedded). No server, no database, no sign-up: the only thing stored is the best score, in the browser's own storage. It runs on a phone in class.
+- **Static and private by design.** No server, no database, no sign-up: the only thing stored is the best score, in the browser's own storage. It runs on a phone in class. In this repository the engine (`app.js`) and the bank (`banco/*.json`) are separate files, so the same engine can run any bank that follows the schema.
 - **Two ways to deploy.** Static hosting on Netlify (the live version), and a WordPress plugin package that renders the games full-screen from a `[lb_juegos]` shortcode and pulls each game's illustration from the media library.
 
 ```text
@@ -41,6 +41,25 @@ course materials ──► item bank (JSON) ──► review spreadsheet ──�
                          ▲                      │
                          └──── corrections ◄────┘
 ```
+
+## Run it and check a bank
+
+```bash
+python -m http.server 8000          # then open http://localhost:8000
+python herramientas/validar_banco.py banco/banco-muestra.json --avisos
+python herramientas/validar_banco.py banco.json --exportar-aprobados banco-aprobado.json
+python -m unittest discover herramientas
+```
+
+The validator enforces [`banco/esquema.json`](banco/esquema.json) and adds rules a schema cannot express: every item cites an article or decree (never a whole code), ids are unique across the bank, each case step has exactly one right answer, and the crossword word matches its term. It also measures the answer-length bias and warns item by item. On the full pilot bank it reports 0 errors and the same 86 of 150 found in the manual review. `--exportar-aprobados` writes a copy with only the items a teacher marked `aprobada`: that file, and nothing else, is what should reach students.
+
+| Path | What it is |
+| --- | --- |
+| `index.html` | Page shell and styles; loads the bank, then the engine |
+| `app.js` | The nine games: crossword and word-search generators, memory, guess, ordering, timed rounds, escalating cases, validity challenge |
+| `banco/banco-muestra.json` | 30-item sample bank that makes all nine games playable |
+| `banco/esquema.json` | JSON Schema for any bank |
+| `herramientas/` | Validator, approved-items export and 12 tests (standard library only) |
 
 ![Game picker](capturas/02-juegos.jpg)
 
@@ -58,8 +77,10 @@ The bank was drafted with an AI model from my own lecture materials, and then ev
 ## Status and honest limits
 
 - **Pilot.** Every item has been checked against the statute; teacher approval of each item is still in progress, and the site says so on every screen ("practice material under teaching review; the official text prevails").
-- **Content is not published here.** The questions are course material; this repository holds the case study and screenshots only.
-- **AI-assisted.** The first draft of the bank, the cover video and the game illustrations were generated with AI tools. Selecting the sources, checking every citation and deciding what stays was my work.
+- **Course material.** All the content (questions, cases, glossary, procedures and validity items) is course material I prepared for my Commercial Law II classes.
+- **Sample bank only.** This repository ships a 30-item sample, chosen so that no sample question shows the answer-length bias, because the full bank is waiting for teacher approval. Once items are approved, the export above produces the bank to publish.
+- **AI-assisted.** The first draft of the bank, the game code, the cover video and the illustrations were produced with AI tools. Selecting the sources, checking every citation, setting the review rules and deciding what stays was my work.
+- **Licenses.** Code under the MIT License ([LICENSE](LICENSE)); the sample bank's legal content under CC BY-NC 4.0 ([banco/LICENCIA.md](banco/LICENCIA.md)).
 
 ## What comes next
 
@@ -87,6 +108,6 @@ Lo central del diseño es que **cada respuesta trae su artículo** y una explica
 
 El banco se redactó con IA a partir de mis materiales de clase y se cotejó ítem por ítem con el Código de Comercio. Ese cotejo encontró cinco diferencias entre mis diapositivas y el Código, y un sesgo en el banco (en 86 de 150 preguntas la opción correcta era la más larga). Todo quedó registrado para la revisión docente. No se usaron claves de examen.
 
-El sitio es un solo archivo HTML, sin servidor, sin registro y sin datos personales. Está publicado en Netlify y también existe como plugin de WordPress. Es un piloto: la aprobación docente de cada ítem sigue en curso. Este repositorio contiene solo el caso de estudio y capturas, no el banco de preguntas.
+El sitio es un solo archivo HTML, sin servidor, sin registro y sin datos personales. Está publicado en Netlify y también existe como plugin de WordPress. Es un piloto: la aprobación docente de cada ítem sigue en curso. Todo el contenido es material de cátedra que preparé para mis clases de Derecho Mercantil II. Este repositorio trae el motor de los nueve juegos con un banco de muestra de 30 ítems, el esquema del banco y un validador con pruebas que exige fundamento en cada ítem, mide el sesgo de longitud y exporta solo los ítems aprobados.
 
 Diseño y desarrollo: Roberto Calderón, abogado y docente de Derecho Mercantil II. Publicado con la marca de mi despacho, Legal Boutique.

@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/calderonerazoroberto-stack/legal-learning-games/banco/esquema.json",
+  "title": "LB Games item bank",
+  "description": "Every item carries its legal basis (fundamento), the date it was checked against the statute (verificado) and the teacher-review status (revision_docente). The validator in herramientas/validar_banco.py enforces this schema plus rules a schema cannot express (unique ids, one correct option per step, answer-length bias).",
+  "type": "object",
+  "required": ["curso", "ciclo", "generado", "preguntas", "vigencia", "casos", "glosario", "secuencias"],
+  "properties": {
+    "curso": { "type": "string", "minLength": 1 },
+    "ciclo": { "type": "string" },
+    "generado": { "$ref": "#/$defs/fecha" },
+    "muestra": { "type": "boolean" },
+    "nota": { "type": "string" },
+    "preguntas": { "type": "array", "items": { "$ref": "#/$defs/pregunta" } },
+    "vigencia": { "type": "array", "items": { "$ref": "#/$defs/vigencia" } },
+    "casos": { "type": "array", "items": { "$ref": "#/$defs/caso" } },
+    "glosario": { "type": "array", "items": { "$ref": "#/$defs/termino" } },
+    "secuencias": { "type": "array", "items": { "$ref": "#/$defs/secuencia" } }
+  },
+  "$defs": {
+    "fecha": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "unidad": { "enum": ["I", "II", "III", "IV", "V"] },
+    "fundamento": {
+      "type": "string",
+      "description": "Exact legal basis: an article, decree or law, never a whole body of law.",
+      "pattern": "(Art|Arts|D\\.L\\.|Ley|LPI|C\\.Com|CPCM)"
+    },
+    "revision": { "enum": ["pendiente", "aprobada", "corregir", "descartada"] },
+    "control": {
+      "type": "object",
+      "required": ["id", "unidad", "verificado", "revision_docente"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "unidad": { "$ref": "#/$defs/unidad" },
+        "verificado": { "$ref": "#/$defs/fecha" },
+        "revision_docente": { "$ref": "#/$defs/revision" }
+      }
+    },
+    "pregunta": {
+      "allOf": [{ "$ref": "#/$defs/control" }],
+      "required": ["tipo", "dif", "pregunta", "opciones", "correcta", "fundamento", "explicacion"],
+      "properties": {
+        "tipo": { "enum": ["concepto", "articulo", "vigencia"] },
+        "dif": { "enum": [1, 2, 3] },
+        "semana": { "type": "integer" },
+        "tema": { "type": "string" },
+        "fuente": { "type": "string" },
+        "pregunta": { "type": "string", "minLength": 10 },
+        "opciones": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 4, "maxItems": 4 },
+        "correcta": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "fundamento": { "$ref": "#/$defs/fundamento" },
+        "explicacion": { "type": "string", "minLength": 10 }
+      }
+    },
+    "vigencia": {
+      "allOf": [{ "$ref": "#/$defs/control" }],
+      "required": ["tipo", "pregunta", "opciones", "correcta", "fundamento", "explicacion"],
+      "properties": {
+        "tipo": { "const": "vigencia" },
+        "pregunta": { "type": "string", "minLength": 3 },
+        "opciones": { "const": ["Vigente", "Derogada o sustituida", "Vigente solo por prórroga transitoria"] },
+        "correcta": { "enum": [0, 1, 2] },
+        "fundamento": { "$ref": "#/$defs/fundamento" },
+        "explicacion": { "type": "string", "minLength": 10 }
+      }
+    },
+    "caso": {
+      "allOf": [{ "$ref": "#/$defs/control" }],
+      "required": ["titulo", "contexto", "pasos"],
+      "properties": {
+        "titulo": { "type": "string" },
+        "contexto": { "type": "string", "minLength": 20 },
+        "pasos": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["situacion", "pregunta", "opciones", "fundamento"],
+            "properties": {
+              "situacion": { "type": "string" },
+              "pregunta": { "type": "string" },
+              "fundamento": { "$ref": "#/$defs/fundamento" },
+              "opciones": {
+                "type": "array", "minItems": 2,
+                "items": {
+                  "type": "object", "required": ["t", "ok", "r"],
+                  "properties": { "t": { "type": "string" }, "ok": { "type": "boolean" }, "r": { "type": "string", "minLength": 5 } }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "termino": {
+      "allOf": [{ "$ref": "#/$defs/control" }],
+      "required": ["termino", "palabra", "pista", "corta", "fundamento"],
+      "properties": {
+        "termino": { "type": "string" },
+        "palabra": { "type": "string", "pattern": "^[A-ZÑ]{3,16}$", "description": "The term in capitals, without accents or spaces, as it goes in the crossword." },
+        "pista": { "type": "string", "minLength": 10 },
+        "corta": { "type": "string" },
+        "fundamento": { "$ref": "#/$defs/fundamento" }
+      }
+    },
+    "secuencia": {
+      "allOf": [{ "$ref": "#/$defs/control" }],
+      "required": ["titulo", "pasos"],
+      "properties": {
+        "titulo": { "type": "string" },
+        "nota": { "type": "string" },
+        "pasos": {
+          "type": "array", "minItems": 2,
+          "items": { "type": "object", "required": ["t", "f"], "properties": { "t": { "type": "string" }, "f": { "$ref": "#/$defs/fundamento" } } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,578 @@
+{
+ "curso": "Derecho Mercantil II",
+ "ciclo": "02-2026",
+ "generado": "2026-11-12",
+ "muestra": true,
+ "nota": "Banco de muestra para el repositorio público. Ítems tomados del banco piloto, cotejados con la norma; la revisión docente sigue pendiente.",
+ "preguntas": [
+  {
+   "semana": 3,
+   "tema": "Marca",
+   "tipo": "concepto",
+   "dif": 1,
+   "fuente": "Semana 03 - Elementos de la empresa (LPI 2024)",
+   "pregunta": "¿Cuánto dura el registro de una marca?",
+   "opciones": [
+    "10 años, renovables",
+    "20 años improrrogables",
+    "Indefinidamente",
+    "5 años, renovables una vez"
+   ],
+   "correcta": 0,
+   "fundamento": "Art. 134 LPI (D.L. 66/2024)",
+   "explicacion": "La marca se registra por 10 años y puede renovarse. Los 20 años improrrogables corresponden a la patente (Art. 205 LPI).",
+   "unidad": "I",
+   "id": "U1-17",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "semana": 3,
+   "tema": "Patentes",
+   "tipo": "articulo",
+   "dif": 2,
+   "fuente": "Semana 03 - Elementos de la empresa (LPI 2024)",
+   "pregunta": "Una startup quiere patentar su 'método de negocios' para vender por suscripción. ¿Qué norma lo impide?",
+   "opciones": [
+    "Art. 197 LPI: materia no patentable",
+    "Art. 205 LPI: vigencia de la patente",
+    "Art. 108 LPI: adquisición de la marca",
+    "Art. 5 romano II C.Com."
+   ],
+   "correcta": 0,
+   "fundamento": "Art. 197 LPI (D.L. 66/2024)",
+   "explicacion": "No son patentables, entre otros, los descubrimientos, teorías científicas, métodos matemáticos y los métodos de negocios y de juego.",
+   "unidad": "I",
+   "id": "U1-21",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "semana": 5,
+   "tema": "Responsabilidad del titular",
+   "tipo": "articulo",
+   "dif": 1,
+   "fuente": "Semana 05 - Introducción a la EIRL",
+   "pregunta": "¿Cuál es la regla general sobre la responsabilidad del titular de una empresa mercantil y su excepción?",
+   "opciones": [
+    "Responsabilidad ilimitada, salvo la EIRL",
+    "Responsabilidad limitada siempre",
+    "Responsabilidad limitada solo para sociedades",
+    "Responsabilidad solidaria con los empleados"
+   ],
+   "correcta": 0,
+   "fundamento": "Art. 600 C.Com.",
+   "explicacion": "El titular responde ilimitadamente; la EIRL es la excepción que permite afectar un patrimonio separado a la actividad empresarial.",
+   "unidad": "II",
+   "id": "U2-01",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "semana": 9,
+   "tema": "Extinción de la quiebra",
+   "tipo": "concepto",
+   "dif": 1,
+   "fuente": "Semana 09 - Rehabilitación del quebrado y suspensión de pagos",
+   "pregunta": "¿Cuál de estas NO es una causa de extinción de la quiebra según el Art. 543 C.Com.?",
+   "opciones": [
+    "El cambio de domicilio del quebrado",
+    "El pago",
+    "La falta de activo",
+    "El convenio entre acreedores y quebrado"
+   ],
+   "correcta": 0,
+   "fundamento": "Art. 543 C.Com.",
+   "explicacion": "Se extingue por pago, falta de activo, falta de concurrencia de acreedores, acuerdo unánime de los acreedores concurrentes y convenio con el quebrado.",
+   "unidad": "III",
+   "id": "U3-18",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "semana": 11,
+   "tema": "Reposición",
+   "tipo": "articulo",
+   "dif": 3,
+   "fuente": "Semana 11 - Títulos valores: teoría general",
+   "pregunta": "Se destruyó una letra de cambio. ¿Ante quién se pide su reposición judicial?",
+   "opciones": [
+    "Ante el juez del lugar de pago",
+    "Ante el Registrador de Comercio",
+    "Ante el notario que la autenticó",
+    "Ante el ISPI"
+   ],
+   "correcta": 0,
+   "fundamento": "Art. 935 C.Com.",
+   "explicacion": "La reposición judicial se hace previa cancelación ante el juez del lugar de pago, con copia o los datos esenciales del título y notificación a los obligados.",
+   "unidad": "IV",
+   "id": "U4-09",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "semana": 12,
+   "tema": "Requisitos de la letra",
+   "tipo": "concepto",
+   "dif": 2,
+   "fuente": "Semana 12 - Letra de cambio I",
+   "pregunta": "Una letra pacta 'intereses del 2 % mensual'. ¿Qué efecto tiene esa cláusula?",
+   "opciones": [
+    "Se tiene por no escrita",
+    "Anula la letra",
+    "Es válida",
+    "Convierte la letra en pagaré"
+   ],
+   "correcta": 0,
+   "fundamento": "Art. 704 C.Com.",
+   "explicacion": "En la letra se tiene por no escrita toda estipulación de intereses o cláusula penal. El pagaré, en cambio, sí admite intereses (Art. 792).",
+   "unidad": "IV",
+   "id": "U4-12",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "semana": 17,
+   "tema": "Fe pública registral",
+   "tipo": "articulo",
+   "dif": 3,
+   "fuente": "Semana 17 - El Registro de Comercio",
+   "pregunta": "Caso 'El poder fantasma': el tercero consultó el Registro, vio inscrito el poder de Cruz y contrató con él. La revocatoria nunca se inscribió. ¿Qué norma protege al tercero?",
+   "opciones": [
+    "Art. 463 C.Com.: fe pública registral",
+    "Art. 461 C.Com.: el Registro es público",
+    "Art. 486 C.Com.: reglas de publicación",
+    "Art. 456 C.Com.: naturaleza del Registro"
+   ],
+   "correcta": 0,
+   "fundamento": "Arts. 462-463 C.Com.",
+   "explicacion": "El contenido de las inscripciones se reputa exacto para quien contrató fiándose de ellas, salvo que el Registro indicara inexactitud o que la conociera por otras fuentes. La revocatoria no inscrita no le es oponible.",
+   "unidad": "V",
+   "id": "U5-04",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "semana": 17,
+   "tema": "Cancelación",
+   "tipo": "concepto",
+   "dif": 2,
+   "fuente": "Semana 17 - El Registro de Comercio",
+   "pregunta": "¿Cuál de estas NO es una vía para cancelar un asiento del Registro según el Art. 479 C.Com.?",
+   "opciones": [
+    "La sola petición verbal de un tercero interesado",
+    "El consentimiento expreso y auténtico de los interesados",
+    "La consecuencia natural de un acto posterior inscrito",
+    "La decisión judicial"
+   ],
+   "correcta": 0,
+   "fundamento": "Arts. 479-480 C.Com.",
+   "explicacion": "Los asientos solo se cancelan por consentimiento auténtico de los interesados, como consecuencia natural de un acto posterior inscrito o por decisión judicial.",
+   "unidad": "V",
+   "id": "U5-08",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  }
+ ],
+ "vigencia": [
+  {
+   "unidad": "I",
+   "tema": "Signos distintivos",
+   "dif": 1,
+   "fuente": "Semana 03",
+   "pregunta": "Ley de Marcas y Otros Signos Distintivos (D.L. 868/2002)",
+   "correcta": 1,
+   "fundamento": "Art. 336 LPI (D.L. 66/2024)",
+   "explicacion": "Derogada por la Ley de Propiedad Intelectual de 2024, vigente desde el 17-II-2025.",
+   "id": "VG-01",
+   "tipo": "vigencia",
+   "opciones": [
+    "Vigente",
+    "Derogada o sustituida",
+    "Vigente solo por prórroga transitoria"
+   ],
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "unidad": "I",
+   "tema": "Signos distintivos",
+   "dif": 1,
+   "fuente": "Semana 03",
+   "pregunta": "Ley de Propiedad Intelectual de 1993 (D.L. 604/1993)",
+   "correcta": 1,
+   "fundamento": "Art. 336 LPI (D.L. 66/2024)",
+   "explicacion": "También la derogó la LPI de 2024, que unificó derecho de autor, signos distintivos y patentes.",
+   "id": "VG-02",
+   "tipo": "vigencia",
+   "opciones": [
+    "Vigente",
+    "Derogada o sustituida",
+    "Vigente solo por prórroga transitoria"
+   ],
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "unidad": "I",
+   "tema": "Nombre comercial",
+   "dif": 2,
+   "fuente": "Semana 03",
+   "pregunta": "Regla: 'el registro del nombre comercial tiene duración indefinida'",
+   "correcta": 1,
+   "fundamento": "Art. 171 LPI (D.L. 66/2024)",
+   "explicacion": "Con la LPI de 2024 el registro dura 10 años renovables.",
+   "id": "VG-04",
+   "tipo": "vigencia",
+   "opciones": [
+    "Vigente",
+    "Derogada o sustituida",
+    "Vigente solo por prórroga transitoria"
+   ],
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "unidad": "II",
+   "tema": "Sociedades",
+   "dif": 3,
+   "fuente": "Material del curso",
+   "pregunta": "Acciones al portador en las sociedades anónimas",
+   "correcta": 1,
+   "fundamento": "D.L. 153/2021 (Arts. 158 y 164 C.Com.)",
+   "explicacion": "Desde octubre de 2021 las acciones solo pueden ser nominativas.",
+   "id": "VG-09",
+   "tipo": "vigencia",
+   "opciones": [
+    "Vigente",
+    "Derogada o sustituida",
+    "Vigente solo por prórroga transitoria"
+   ],
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "unidad": "III",
+   "tema": "Régimen procesal",
+   "dif": 3,
+   "fuente": "Semana 08",
+   "pregunta": "Arts. 659 a 777 del Código de Procedimientos Civiles (concurso y quiebra)",
+   "correcta": 2,
+   "fundamento": "D.L. 377/2010; Art. 705 CPCM",
+   "explicacion": "El C.Pr.C. está derogado, pero estos artículos siguen aplicándose por la prórroga del D.L. 377/2010; el CPCM es supletorio.",
+   "id": "VG-11",
+   "tipo": "vigencia",
+   "opciones": [
+    "Vigente",
+    "Derogada o sustituida",
+    "Vigente solo por prórroga transitoria"
+   ],
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "unidad": "IV",
+   "tema": "Cheque",
+   "dif": 3,
+   "fuente": "Material del curso",
+   "pregunta": "Truncamiento de cheques (Arts. 838-A a 838-E C.Com.)",
+   "correcta": 0,
+   "fundamento": "D.L. 972/2024",
+   "explicacion": "Vigente: el D.L. 972/2024 incorporó el truncamiento de cheques al C.Com.",
+   "id": "VG-13",
+   "tipo": "vigencia",
+   "opciones": [
+    "Vigente",
+    "Derogada o sustituida",
+    "Vigente solo por prórroga transitoria"
+   ],
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  }
+ ],
+ "casos": [
+  {
+   "id": "caso-u1",
+   "unidad": "I",
+   "titulo": "La Bendición vs. La Bendición Express",
+   "fuente": "Semana 03 - Caso práctico N.º 1",
+   "contexto": "Rosa opera desde 2015 la pupusería «La Bendición» en Santa Tecla. Inscribió el nombre comercial ese año y nunca lo renovó. En 2026 su primo abre enfrente «La Bendición Express», con rótulo casi idéntico, y lo registra como marca de servicios de restaurante (clase 43). Las ventas de Rosa caen 30 %. Usted es su abogado.",
+   "pasos": [
+    {
+     "situacion": "Rosa llega a su oficina convencida de que 'perdió el nombre' porque el primo tiene registro y ella no renovó.",
+     "pregunta": "¿Qué le explica primero sobre su derecho al nombre comercial?",
+     "opciones": [
+      {
+       "t": "Su derecho nace del primer uso público, continuo y de buena fe; el registro solo es declarativo",
+       "ok": true,
+       "r": "Correcto. Art. 168 LPI: el derecho nace del uso; el registro crea una presunción de propiedad (Art. 171)."
+      },
+      {
+       "t": "Sin registro vigente no tiene ningún derecho",
+       "ok": false,
+       "r": "No. Eso es cierto para la marca (Art. 108), no para el nombre comercial."
+      },
+      {
+       "t": "Su derecho depende de la matrícula de empresa",
+       "ok": false,
+       "r": "No. La matrícula (Art. 411 C.Com.) es una obligación registral, no el origen del derecho al nombre."
+      }
+     ],
+     "fundamento": "Arts. 168 y 171 LPI"
+    },
+    {
+     "situacion": "Revisan juntos el registro del primo: es una MARCA de servicios, no un nombre comercial.",
+     "pregunta": "¿Con qué norma ataca la validez de ese registro de marca?",
+     "opciones": [
+      {
+       "t": "Art. 112 lit. c) LPI: inadmisible por confusión con un nombre comercial usado antes",
+       "ok": true,
+       "r": "Correcto. Es una causal de inadmisibilidad por derechos de terceros."
+      },
+      {
+       "t": "Art. 134 LPI: vigencia de 10 años",
+       "ok": false,
+       "r": "No. Esa norma solo fija la duración del registro."
+      },
+      {
+       "t": "Art. 563 C.Com.: no competencia del vendedor",
+       "ok": false,
+       "r": "No. El primo no le compró la empresa a Rosa."
+      }
+     ],
+     "fundamento": "Art. 112 lit. c) LPI"
+    },
+    {
+     "situacion": "Rosa pregunta qué pasa con su inscripción de 2015, que nunca renovó.",
+     "pregunta": "¿Qué norma revisa para responderle?",
+     "opciones": [
+      {
+       "t": "El régimen transitorio del Art. 335 LPI y la vigencia de 10 años del Art. 171",
+       "ok": true,
+       "r": "Correcto. Los registros anteriores con más de diez años tienen un plazo especial de dos años para renovar."
+      },
+      {
+       "t": "El Art. 205 LPI sobre patentes",
+       "ok": false,
+       "r": "No. Rosa no tiene una patente."
+      },
+      {
+       "t": "Ninguna: los registros anteriores a 2025 son eternos",
+       "ok": false,
+       "r": "No. La LPI de 2024 eliminó la duración indefinida."
+      }
+     ],
+     "fundamento": "Arts. 171 y 335 LPI"
+    },
+    {
+     "situacion": "Las ventas siguen cayendo mientras dura el proceso.",
+     "pregunta": "¿Qué estrategia completa le propone?",
+     "opciones": [
+      {
+       "t": "Atacar el registro de la marca, accionar por competencia desleal y pedir medidas precautorias",
+       "ok": true,
+       "r": "Correcto. Arts. 302-304 (competencia desleal) y 291 (medidas precautorias) LPI. Recuerde la prescripción del Art. 304."
+      },
+      {
+       "t": "Esperar a que venza el registro del primo",
+       "ok": false,
+       "r": "No. Serían 10 años de pérdidas y el riesgo de prescripción."
+      },
+      {
+       "t": "Cambiar el nombre de su pupusería",
+       "ok": false,
+       "r": "No. Tiene un derecho anterior que la ley protege."
+      }
+     ],
+     "fundamento": "Arts. 291 y 302-304 LPI"
+    }
+   ],
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  }
+ ],
+ "glosario": [
+  {
+   "id": "GL-01",
+   "termino": "Empresa",
+   "palabra": "EMPRESA",
+   "pista": "Conjunto coordinado de trabajo, elementos materiales y valores incorpóreos que ofrece bienes o servicios al público",
+   "corta": "Trabajo + bienes + valores incorpóreos",
+   "fundamento": "Art. 553 C.Com.",
+   "unidad": "I",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-05",
+   "termino": "Marca",
+   "palabra": "MARCA",
+   "pista": "Signo distintivo cuyo derecho se adquiere por el registro",
+   "corta": "Derecho que nace del registro",
+   "fundamento": "Art. 108 LPI",
+   "unidad": "I",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-06",
+   "termino": "Emblema",
+   "palabra": "EMBLEMA",
+   "pista": "Signo figurativo que identifica a la empresa o a sus establecimientos",
+   "corta": "Signo figurativo de la empresa",
+   "fundamento": "Arts. 3 n.º 35 y 174 LPI",
+   "unidad": "I",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-07",
+   "termino": "Patente",
+   "palabra": "PATENTE",
+   "pista": "Derecho exclusivo de 20 años improrrogables sobre una invención",
+   "corta": "20 años sobre una invención",
+   "fundamento": "Art. 205 LPI",
+   "unidad": "I",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-09",
+   "termino": "Matrícula",
+   "palabra": "MATRICULA",
+   "pista": "Primera obligación del Art. 411: la de la empresa y sus locales",
+   "corta": "La empresa debe tenerla vigente",
+   "fundamento": "Arts. 411-I y 419 C.Com.",
+   "unidad": "I",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-14",
+   "termino": "Auditor",
+   "palabra": "AUDITOR",
+   "pista": "Profesional externo que certifica el inventario previo de la EIRL",
+   "corta": "Certifica el inventario de la EIRL",
+   "fundamento": "Art. 602 C.Com.",
+   "unidad": "II",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-15",
+   "termino": "Inventario",
+   "palabra": "INVENTARIO",
+   "pista": "Debe hacerse, de todos los bienes, antes de constituir la EIRL",
+   "corta": "Previo a constituir la EIRL",
+   "fundamento": "Art. 602 C.Com.",
+   "unidad": "II",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-22",
+   "termino": "Quiebra",
+   "palabra": "QUIEBRA",
+   "pista": "Estado que el juez declara al comerciante que cesó en sus pagos",
+   "corta": "Declaración judicial constitutiva",
+   "fundamento": "Art. 498 C.Com.",
+   "unidad": "III",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-28",
+   "termino": "Convenio",
+   "palabra": "CONVENIO",
+   "pista": "Acuerdo entre acreedores y quebrado que extingue la quiebra",
+   "corta": "Extingue la quiebra por acuerdo",
+   "fundamento": "Art. 543-V C.Com.",
+   "unidad": "III",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-31",
+   "termino": "Literalidad",
+   "palabra": "LITERALIDAD",
+   "pista": "Característica: el derecho vale por lo que dice el texto del título",
+   "corta": "El derecho vale por lo escrito",
+   "fundamento": "Arts. 623 y 634 C.Com.",
+   "unidad": "IV",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-36",
+   "termino": "Aval",
+   "palabra": "AVAL",
+   "pista": "Garantía del pago de la letra, total o parcial",
+   "corta": "Garantía autónoma de la letra",
+   "fundamento": "Arts. 725 y 729 C.Com.",
+   "unidad": "IV",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-42",
+   "termino": "Pagaré",
+   "palabra": "PAGARE",
+   "pista": "Título con promesa incondicional de pago que sí admite intereses",
+   "corta": "Promesa de pago con intereses",
+   "fundamento": "Arts. 788 y 792 C.Com.",
+   "unidad": "IV",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-43",
+   "termino": "Cheque",
+   "palabra": "CHEQUE",
+   "pista": "Título que es siempre pagadero a la vista",
+   "corta": "Siempre pagadero a la vista",
+   "fundamento": "Art. 804 C.Com.",
+   "unidad": "IV",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  },
+  {
+   "id": "GL-51",
+   "termino": "Prioridad",
+   "palabra": "PRIORIDAD",
+   "pista": "Principio: los efectos cuentan desde el día y hora de presentación",
+   "corta": "Efectos desde la presentación",
+   "fundamento": "Art. 475 C.Com.",
+   "unidad": "V",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  }
+ ],
+ "secuencias": [
+  {
+   "id": "sq-reposicion",
+   "unidad": "IV",
+   "titulo": "Reponer un título nominativo sin juez",
+   "pasos": [
+    {
+     "t": "El titular registrado lo solicita al emisor",
+     "f": "Art. 932 C.Com."
+    },
+    {
+     "t": "El emisor publica un aviso que identifica el título",
+     "f": "Arts. 932 y 486 C.Com."
+    },
+    {
+     "t": "Pasan 30 días desde la última publicación sin oposición",
+     "f": "Art. 932 C.Com."
+    },
+    {
+     "t": "El emisor repone el título",
+     "f": "Art. 932 C.Com."
+    }
+   ],
+   "nota": "Si alguien se opone dentro de los 30 días, el emisor no puede reponerlo por esta vía (Art. 932 C.Com.).",
+   "verificado": "2026-11-12",
+   "revision_docente": "pendiente"
+  }
+ ]
+}
