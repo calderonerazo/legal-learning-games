@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/calderonerazoroberto-stack/legal-learning-games/banco/esquema.json",
+  "$id": "https://github.com/calderonerazo/legal-learning-games/banco/esquema.json",
   "title": "LB Games item bank",
   "description": "Every item carries its legal basis (fundamento), the date it was checked against the statute (verificado) and the teacher-review status (revision_docente). The validator in herramientas/validar_banco.py enforces this schema plus rules a schema cannot express (unique ids, one correct option per step, answer-length bias).",
   "type": "object",
